@@ -1,0 +1,23 @@
+.App {
+  max-width: 600px;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+}
+
+.chat-box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  min-height: 300px;
+  margin-bottom: 10px;
+  overflow-y: auto;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+  margin-right: 5px;
+}
+
+button {
+  padding: 10px 15px;
+}
